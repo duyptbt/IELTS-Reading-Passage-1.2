@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Reading Skill Focus — Part 1.2",
+  "description": "Interactive IELTS Reading Skill Focus Part 1.2 (Reducing electricity consumption on the Isle of Eigg) with Practice, timed Test, and Vocabulary Consolidation modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
